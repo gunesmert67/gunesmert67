@@ -99,19 +99,6 @@
 
 ---
 
-### 📊 GitHub Statistics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=gunesmert67&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Mert's GitHub Stats" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gunesmert67&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="150" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=gunesmert67&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
 <div align="center">
   <sub>Built with precision, clarity, and the <strong>vibe coding</strong> philosophy ⚡</sub>
 </div>
