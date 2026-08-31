@@ -17,9 +17,6 @@
     <a href="mailto:gunesmert67@gmail.com">
       <img src="https://img.shields.io/badge/Email-gunesmert67%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://x.com/mertgunes_6767" target="_blank">
-      <img src="https://img.shields.io/badge/Twitter-mertgunes__6767-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" />
-    </a>
   </p>
 </div>
 
