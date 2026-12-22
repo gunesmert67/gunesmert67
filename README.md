@@ -29,7 +29,7 @@
 
 - **Role:** Product &amp; Technology Manager at **Alkom Technology**
 - **Education:**
-  - **M.Sc. in Management Information Systems &amp; Engineering** — Marmara University (GPA: 3.90 / 4.00)
+  - **M.Sc. in Management Information Systems &amp; Engineering** — Marmara University (GPA: 3.95 / 4.00)
   - **B.Sc. in Mechatronics Engineering** — Istanbul Ticaret University (100% Scholarship)
 - **Focus:** Multi-Agent AI Pipelines, Offline RAG Systems, Next.js &amp; Supabase Full-Stack Platforms, Technical SEO &amp; B2B Automation.
 - **Approach:** Combining physical engineering discipline with modern AI orchestration and reliable software architecture.
