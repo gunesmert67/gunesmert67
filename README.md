@@ -27,7 +27,7 @@
 
 ### About
 
-- **Role:** Product &amp; Technology Manager at **Alkom Technology**
+- **Role:** Product &amp; Technology Manager
 - **Education:**
   - **M.Sc. in Management Information Systems &amp; Engineering** — Marmara University (GPA: 3.95 / 4.00)
   - **B.Sc. in Mechatronics Engineering** — Istanbul Ticaret University (100% Scholarship)
